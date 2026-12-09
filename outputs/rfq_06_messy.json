@@ -1,0 +1,100 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "customer_name": "Granite Peak Mining",
+  "non_item_rows": [
+    "need asap for the crusher rebuild:"
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "quantity_vague",
+        "unit_missing",
+        "no_match"
+      ],
+      "note": null
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": "RL153354",
+      "match_method": "description",
+      "confidence": 0.75,
+      "needs_review": true,
+      "flags": [
+        "quantity_vague",
+        "description_tie: RL153354 / RL131850"
+      ],
+      "note": "Closest catalog description: RL153354 - Disposable nitrile gloves, 5 mil, powder-free, size L, box of 100"
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "unit_missing",
+        "no_match"
+      ],
+      "note": null
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24,
+      "unit": null,
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.75,
+      "needs_review": true,
+      "flags": [
+        "unit_missing"
+      ],
+      "note": "Closest catalog description: RL104165 - Deep groove ball bearing 6205-2RS, rubber sealed both sides"
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "unit_missing",
+        "no_match"
+      ],
+      "note": null
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": "RL165909",
+      "match_method": "description",
+      "confidence": 0.75,
+      "needs_review": true,
+      "flags": [
+        "quantity_missing",
+        "unit_missing"
+      ],
+      "note": "Closest catalog description: RL165909 - O-ring AS568-214, Buna-N 70A, pack of 25"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 0.9211,
+  "match_precision": 0.9412,
+  "match_recall": 0.9412,
+  "additional_metrics": {
+    "labeled_rfqs": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "labeled_lines": 19,
+    "extraction_line_level_accuracy": 0.8421,
+    "quantity_accuracy": 1.0,
+    "unit_accuracy": 0.8421,
+    "customer_id_correct": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "proposed_matches": 17,
+    "correct_matches": 16,
+    "auto_accept_rate": 0.4211,
+    "auto_accept_precision": 1.0,
+    "auto_accept_fully_correct_lines": 8,
+    "threshold_table": [
+      {
+        "threshold": 0.5,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.6,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.7,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 10,
+        "correct": 10,
+        "precision": 1.0,
+        "coverage": 0.5263
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 8,
+        "correct": 8,
+        "precision": 1.0,
+        "coverage": 0.4211
+      },
+      {
+        "threshold": 0.85,
+        "accepted": 8,
+        "correct": 8,
+        "precision": 1.0,
+        "coverage": 0.4211
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 8,
+        "correct": 8,
+        "precision": 1.0,
+        "coverage": 0.4211
+      },
+      {
+        "threshold": 0.95,
+        "accepted": 8,
+        "correct": 8,
+        "precision": 1.0,
+        "coverage": 0.4211
+      }
+    ],
+    "threshold_decision": "keep 0.80",
+    "wrong_lines": [
+      {
+        "rfq": "rfq_01_email",
+        "line": 2,
+        "flagged_for_review": true
+      },
+      {
+        "rfq": "rfq_01_email",
+        "line": 3,
+        "flagged_for_review": true
+      },
+      {
+        "rfq": "rfq_02_clearwater",
+        "line": 3,
+        "flagged_for_review": true
+      },
+      {
+        "rfq": "rfq_03_tricounty",
+        "line": 6,
+        "flagged_for_review": true
+      }
+    ]
+  }
+}

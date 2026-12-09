@@ -1,0 +1,46 @@
+{
+  "total": {
+    "calls": 4,
+    "input_tokens": 6788,
+    "output_tokens": 1263,
+    "latency_ms": 5094
+  },
+  "per_rfq": {
+    "rfq_01_email": {
+      "calls": 1,
+      "input_tokens": 1905,
+      "output_tokens": 412,
+      "latency_ms": 1557
+    },
+    "rfq_02_clearwater": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0
+    },
+    "rfq_03_tricounty": {
+      "calls": 1,
+      "input_tokens": 990,
+      "output_tokens": 34,
+      "latency_ms": 456
+    },
+    "rfq_04_handwritten": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0
+    },
+    "rfq_05_forwarded_chain": {
+      "calls": 1,
+      "input_tokens": 2012,
+      "output_tokens": 330,
+      "latency_ms": 1383
+    },
+    "rfq_06_messy": {
+      "calls": 1,
+      "input_tokens": 1881,
+      "output_tokens": 487,
+      "latency_ms": 1698
+    }
+  }
+}
